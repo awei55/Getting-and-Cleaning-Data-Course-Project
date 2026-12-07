@@ -1,7 +1,30 @@
-Variables:
+# Code Book
+
+This code book describes the data in `tidy_data.txt`, the variables it contains, and what it measures.
+
+## 1. The raw data
+
+**Source:** 
+<http://archive.ics.uci.edu/ml/datasets/Human+Activity+Recognition+Using+Smartphones>
+
+**Files used by the script:**
+
+ `features.txt` - Names of the 561 features
+`activity_labels.txt` - Activity codes (1–6) and their names
+`train/X_train.txt`, `test/X_test.txt` - Calculated sensor data
+`train/y_train.txt`, `test/y_test.txt` - Activity labels per observation in X
+`train/subject_train.txt`, `test/subject_test.txt`  Subject ID (1–30) for each window
+
+
+## Variables:
+
+### Identifying Variables
 
 "1" "Subject"
 "2" "activityLabel"
+
+### Measurement Variables
+
 "3" "TimeBodyAcc-Mean-X"
 "4" "TimeBodyAcc-Mean-Y"
 "5" "TimeBodyAcc-Mean-Z"
@@ -63,8 +86,19 @@ Variables:
 "61" "FrequencyBodyAccMag-Mean"
 "62" "FrequencyBodyAccMag-STD"
 "63" "FrequencyBodyAccJerkMag-Mean"
-"64" "FrequencyBodyAccJerkMag-STD"
-"65" "FrequencyBodyGyroMag-Mean"
-"66" "FrequencyBodyGyroMag-STD"
-"67" "FrequencyBodyGyroJerkMag-Mean"
-"68" "FrequencyBodyGyroJerkMag-STD"
+.
+
+
+
+## 2. Details
+
+### Identifying Variables
+
+| # | Variable | Description | Values |
+|---|---|---|---|
+| 1 | `subject` | ID of the volunteer | Integer, 1 to 30 |
+| 2 | `activity` | Activity performed | `WALKING`, `WALKING_UPSTAIRS`, `WALKING_DOWNSTAIRS`, `SITTING`, `STANDING`, `LAYING` |
+
+### Measurements
+
+Each of the 66 measurement columns holds the average, for one subject and one activity, of the mean or standard-deviation feature from the original data.
