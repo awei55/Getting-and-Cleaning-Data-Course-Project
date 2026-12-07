@@ -20,8 +20,8 @@ This code book describes the data in `tidy_data.txt`, the variables it contains,
 
 ### Identifying Variables
 
-"1" "Subject"
-"2" "activityLabel"
+| 1 | Subject |
+| 2 | activityLabel |
 
 ### Measurement Variables
 
@@ -97,8 +97,10 @@ This code book describes the data in `tidy_data.txt`, the variables it contains,
 
 ### Identifying Variables
 
-| 1 | `subject` | ID of the volunteer | Integer, 1 to 30 |
-| 2 | `activity` | Activity performed | `WALKING`, `WALKING_UPSTAIRS`, `WALKING_DOWNSTAIRS`, `SITTING`, `STANDING`, `LAYING` |
+
+| 1 | subject | ID of the volunteer | Integer, 1 to 30 |
+| 2 | activity | Activity performed | WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING |
+
 
 ### Transformations
 
