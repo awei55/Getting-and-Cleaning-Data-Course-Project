@@ -14,3 +14,5 @@ The R script:
 5. From the data set in step 4, creates a second, independent tidy data set with the average of each variable for each activity and each subject.
 
 Uses dplyr and pipes to perform simple data manipulation and cleanup.
+
+>install.packages("dplyr")
