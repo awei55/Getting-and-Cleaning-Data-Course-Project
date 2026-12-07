@@ -100,7 +100,8 @@ This code book describes the data in `tidy_data.txt`, the variables it contains,
 
 ### Identifying Variables
 
-
+| Index | Feature | Description | Value |
+| --- | --- | --- | --- |
 | 1 | subject | ID of the volunteer | Integer, 1 to 30 |
 | 2 | activity | Activity performed | WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING |
 
