@@ -20,6 +20,9 @@ This code book describes the data in `tidy_data.txt`, the variables it contains,
 
 ### Identifying Variables
 
+
+| Index | Feature |
+| --- | --- |
 | 1 | Subject |
 | 2 | activityLabel |
 
